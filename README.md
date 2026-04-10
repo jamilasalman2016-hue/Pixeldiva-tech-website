@@ -1,2 +1,2 @@
 # Pixeldiva-tech-website
-Landing page for LuminousTech brand
+luminous-tech-website
